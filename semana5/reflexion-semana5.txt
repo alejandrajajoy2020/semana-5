@@ -1,0 +1,8 @@
+Las APIs permiten que muchas personas compartan información desde distintos lugares y dispositivos.
+Pueden organizar reportes y alertas en un solo canal para que sean más fáciles de revisar.
+Gracias a ellas, una comunidad puede enviar información de forma rápida y estandarizada.
+También ayudan a que los datos lleguen de manera ordenada al sistema correcto.
+Esto mejora la comunicación y reduce la posibilidad de perder mensajes importantes.
+Una API puede ser el puente entre ciudadanos, voluntarios y administradores.
+De esta manera, las alertas se gestionan con más claridad y eficiencia.
+Además, facilita la creación de aplicaciones que respondan a necesidades reales de la comunidad.

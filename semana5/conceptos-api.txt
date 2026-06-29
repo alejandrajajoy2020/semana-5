@@ -1,0 +1,4 @@
+La ruta POST /reporte recibe datos enviados en el cuerpo de la solicitud en formato JSON.
+Cuando un cliente envía un mensaje, el servidor lo procesa y devuelve una respuesta indicando que el reporte fue recibido.
+Esta ruta sirve para registrar información de forma organizada desde una aplicación o desde un cliente externo.
+En una aplicación comunitaria podría usarse para enviar reportes, alertas, incidencias o comentarios que luego puedan revisarse.

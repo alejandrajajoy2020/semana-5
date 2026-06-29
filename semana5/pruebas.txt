@@ -1,0 +1,8 @@
+Prueba 1 - Ruta /:
+Muestra el mensaje 'Servidor activo' en el navegador, confirmando que el servidor está funcionando.
+
+Prueba 2 - Ruta /saludo:
+Devuelve el mensaje 'Hola comunidad', que demuestra la respuesta de una ruta sencilla.
+
+Prueba 3 - Ruta /mensaje/juan:
+Muestra 'Hola juan' porque la ruta recibe un parámetro llamado nombre desde la URL.
